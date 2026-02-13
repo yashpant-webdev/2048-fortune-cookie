@@ -1,0 +1,25 @@
+.gridContainer {
+  position: relative;
+  background: #bbada0;
+  border-radius: 10px;
+  padding: 8px;
+  box-sizing: border-box;
+}
+
+.gridBackground {
+  display: grid;
+  gap: 8px;
+}
+
+.emptyCell {
+  background: rgba(238, 228, 218, 0.35);
+  border-radius: 6px;
+}
+
+.tilesLayer {
+  position: absolute;
+  top: 8px;
+  left: 8px;
+  right: 8px;
+  bottom: 8px;
+}

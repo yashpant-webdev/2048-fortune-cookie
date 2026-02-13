@@ -1,0 +1,45 @@
+.tile {
+  position: absolute;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 8px;
+  font-family: 'Outfit', sans-serif;
+  font-weight: 800;
+  font-size: 36px;
+  transition: top 0.12s ease, left 0.12s ease;
+  user-select: none;
+  z-index: 10;
+}
+
+.tileNew {
+  animation: tileAppear 0.2s ease forwards;
+}
+
+.tileMerged {
+  animation: tilePop 0.2s ease forwards;
+  z-index: 20;
+}
+
+@keyframes tileAppear {
+  0% {
+    transform: scale(0);
+    opacity: 0;
+  }
+  100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+@keyframes tilePop {
+  0% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.18);
+  }
+  100% {
+    transform: scale(1);
+  }
+}

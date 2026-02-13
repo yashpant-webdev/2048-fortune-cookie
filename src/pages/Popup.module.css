@@ -1,0 +1,40 @@
+.popup {
+  background: #faf8ef;
+  transition: width 0.2s ease;
+  padding-bottom: 4px;
+}
+
+.gameArea {
+  position: relative;
+}
+
+.loading {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 200px;
+  font-family: 'Outfit', sans-serif;
+  font-size: 16px;
+  color: #8f7a66;
+}
+
+.instructions {
+  text-align: center;
+  font-family: 'Outfit', sans-serif;
+  font-size: 13px;
+  color: #8f7a66;
+  padding: 8px 0 12px 0;
+  margin: 0;
+}
+
+.kbd {
+  display: inline-block;
+  background: #eee4da;
+  border: 1px solid #ccc0b3;
+  border-radius: 4px;
+  padding: 1px 6px;
+  font-family: 'Outfit', sans-serif;
+  font-size: 11px;
+  font-weight: 600;
+  color: #776e65;
+}
